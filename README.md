@@ -1,10 +1,22 @@
 # Copyright (c) Support Intelligence, Inc. 2020-2026. All Rights Reserved.
 
-# Hollomon3
+# Hollomon3 — Content Fingerprinting Crate
+
+[![Crate](https://img.shields.io/badge/crate-hollomon3-blue)](https://crates.io)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Rust](https://img.shields.io/badge/rust-1.80%2B-orange)](https://rust-lang.org)
 
 Content fingerprinting via Hilbert curve mapping and Lanczos-3 downsampling.
 Produces compact 16-byte fingerprints suitable for file identification,
-clustering, deduplication, and threat detection.
+clustering, deduplication, and threat detection. AVX2-accelerated on x86\_64.
+Zero dependencies.
+
+## Installation
+
+```toml
+[dependencies]
+hollomon3 = "3.0.0"
+```
 
 ## Quick Start
 
@@ -185,3 +197,9 @@ hollomon3 as a YARA-X module. The four-step process:
 This crate is licensed under the MIT License. See [PATENTS.md](PATENTS.md)
 for the patent pledge covering the fingerprinting techniques implemented
 herein.
+
+## See Also
+
+- [INTEGRATION.md](INTEGRATION.md) — how to integrate hollomon3 as a YARA-X module
+- [PATENTS.md](PATENTS.md) — patent pledge for fingerprinting techniques
+- [yara-x](https://github.com/ninjatechlab/yara-x) — the YARA-X pattern matching engine
