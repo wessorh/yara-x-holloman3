@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>hollomon3 v3.0.0 — cask.io</title>
+<meta charset="utf-8">
+<style>
+body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2em auto; padding: 0 1em; }
+pre { background: #f5f5f5; padding: 1em; border-radius: 4px; overflow-x: auto; }
+code { background: #f0f0f0; padding: 1px 4px; border-radius: 2px; }
+h1 { border-bottom: 2px solid #333; padding-bottom: 0.3em; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #ddd; }
+th { background: #333; color: white; }
+</style>
+</head>
+<body>
+<h1>hollomon3 v3.0.0</h1>
+
+<p>Content fingerprinting via Hilbert curve mapping and Lanczos-3 downsampling.
+Produces compact 16-byte fingerprints for file identification, clustering,
+and threat detection. AVX2-accelerated on x86_64. Zero dependencies.</p>
+
+<h2>Download</h2>
+<table>
+<tr><th>File</th><th>Size</th><th>SHA-256</th></tr>
+<tr>
+  <td><a href="hollomon3-3.0.0.cask">hollomon3-3.0.0.cask</a></td>
+  <td>269 KB</td>
+  <td><code>ccfbe47db58b463ad219f3485592445b00dd77f927e862cc66778cc25ef87b47</code></td>
+</tr>
+</table>
+
+<h2>Install</h2>
+<pre>cask install hollomon3</pre>
+
+<p>Or manually:</p>
+<pre>curl -O https://cask.io/crates/hollomon3/3.0.0/hollomon3-3.0.0.cask
+sha256sum -c hollomon3-3.0.0.cask.sha256
+tar xzf hollomon3-3.0.0.cask
+cd hollomon3-3.0.0
+cargo build --release</pre>
+
+<p>Add to <code>Cargo.toml</code>:</p>
+<pre>[dependencies]
+hollomon3 = "3.0.0"</pre>
+
+<p>Source on <a href="https://github.com/wessorh/yara-x-hollomon3">GitHub</a>.</p>
+
+<h2>Documentation</h2>
+<ul>
+  <li><a href="https://github.com/wessorh/yara-x-hollomon3/blob/main/README.md">README</a></li>
+  <li><a href="https://github.com/wessorh/yara-x-hollomon3/blob/main/INTEGRATION.md">YARA-X Integration Guide</a></li>
+  <li><a href="https://github.com/wessorh/yara-x-hollomon3/blob/main/LICENSE">License (Apache 2.0)</a></li>
+</ul>
+
+<p style="margin-top:3em; color:#888; font-size:0.85em;">
+Copyright &copy; 2020-2026 Support Intelligence, Inc. All Rights Reserved.
+</p>
+</body>
+</html>

@@ -2,8 +2,9 @@
 
 # Hollomon3 — Content Fingerprinting Crate
 
-[![Crate](https://img.shields.io/badge/crate-hollomon3-blue)](https://crates.io)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Crate](https://img.shields.io/badge/crate-hollomon3-blue)](https://cask.io/crates/hollomon3)
+[![GitHub](https://img.shields.io/badge/github-wessorh/yara--x--hollomon3-black)](https://github.com/wessorh/yara-x-hollomon3)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
 [![Rust](https://img.shields.io/badge/rust-1.80%2B-orange)](https://rust-lang.org)
 
 Content fingerprinting via Hilbert curve mapping and Lanczos-3 downsampling.
@@ -192,14 +193,22 @@ hollomon3 as a YARA-X module. The four-step process:
 3. Implement the module's `main_fn` (three function calls)
 4. Feature-gate and build
 
-## License and Patents
+## License
 
-This crate is licensed under the MIT License. See [PATENTS.md](PATENTS.md)
-for the patent pledge covering the fingerprinting techniques implemented
-herein.
+This crate is licensed under the Apache License, Version 2.0.
+
+Apache 2.0 includes a binding patent grant (Section 3) and defensive
+termination — if you file a patent lawsuit alleging that hollomon3
+infringes your patents, your patent license terminates. This replaces
+the previous custom patent pledge with a standard, court-tested,
+OSI-approved license.
+
+See [LICENSE](LICENSE) for the full terms. [PATENTS.md](PATENTS.md)
+summarises the patent provisions.
 
 ## See Also
 
 - [INTEGRATION.md](INTEGRATION.md) — how to integrate hollomon3 as a YARA-X module
-- [PATENTS.md](PATENTS.md) — patent pledge for fingerprinting techniques
-- [yara-x](https://github.com/ninjatechlab/yara-x) — the YARA-X pattern matching engine
+- [PATENTS.md](PATENTS.md) — patent grant summary (Apache 2.0 §3)
+- [GitHub Repository](https://github.com/wessorh/yara-x-hollomon3) — source code and releases
+- [cask.io](https://cask.io/crates/hollomon3) — crate distribution on cask.io
