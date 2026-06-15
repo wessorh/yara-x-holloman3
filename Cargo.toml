@@ -1,0 +1,22 @@
+# Copyright (c) Support Intelligence, Inc. 2020-2026. All Rights Reserved.
+[package]
+name = "holloman3"
+version = "3.0.0"
+edition = "2021"
+description = """
+Content fingerprinting via Hilbert curve mapping and Lanczos-3 downsampling.
+Produces compact 16-byte fingerprints for file identification, clustering,
+deduplication, and threat detection. AVX2-accelerated on x86_64. Zero
+dependencies. Used by the holloman YARA-X module.
+"""
+license = "Apache-2.0"
+repository = "https://github.com/wessorh/yara-x-holloman3"
+documentation = "https://github.com/wessorh/yara-x-holloman3"
+homepage = "https://github.com/wessorh/yara-x-holloman3"
+keywords = ["fingerprint", "holloman", "hilbert", "lanczos", "yara", "malware", "avx2"]
+categories = ["science", "parsing"]
+
+[features]
+default = []
+
+[dependencies]
