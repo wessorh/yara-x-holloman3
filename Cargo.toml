@@ -1,0 +1,13 @@
+# Copyright (c) Support Intelligence, Inc. 2020-2026. All Rights Reserved.
+[package]
+name = "hollomon3"
+version = "3.0.0"
+edition = "2021"
+description = "Hollomon fingerprinting: Hilbert curve + Lanczos-3 → 16-byte content fingerprint"
+license = "MIT"
+repository = "https://github.com/ninjatechlab/yara-x"
+
+[features]
+default = []
+
+[dependencies]

@@ -1,3 +1,4 @@
+// Copyright (c) Support Intelligence, Inc. 2020-2026. All Rights Reserved.
 //! Hollomon3 — Content fingerprinting via Hilbert curve mapping
 //! and Lanczos-3 downsampling.
 //!
